@@ -1,0 +1,8 @@
+services:
+  vulnerable-app:
+    build: ./vulnerable-app
+    container_name: vulnerable-app
+    ports:
+      - "8080:8080"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
